@@ -65,7 +65,15 @@ $ ./print_widths.brie test-16-color.bmp
 File: test-16-color.bmp         Width: 1112
 ```
 
-
+### Running script for a very large number of files
+In some cases the number of files you want to process exceeds the capacity of a command-line arguments buffer. In this case you can run the utility in a special mode where it gets each file's path from stdin. Just set a second command-line argument as '-'.
+```
+$ ls *.bmp | brie print_widths.brie -
+File: test-16-color.bmp         Width: 1112
+File: test-24-bit.bmp           Width: 1112
+File: test-256-color.bmp                Width: 1112
+File: test-monochrome.bmp               Width: 1112
+```
 
 
 
