@@ -2,9 +2,9 @@
 
 [Reasons to develop BRIE.](https://github.com/michael-popov/brie/wiki/Reasons-to-develop-BRIE)
 
-General description.
+[General description.](https://github.com/michael-popov/brie/wiki/General-description)
 
-Running BRIE.
+[Running BRIE.](https://github.com/michael-popov/brie/wiki/Running-BRIE)
 
 Functions.
 
