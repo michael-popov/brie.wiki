@@ -72,5 +72,13 @@ t = read('composite') -- Returns a table consisting of integer k and an array of
                       -- each containing a set of values as defined for a struct "component".
 ```
 
+### setpos(\<offset\>)
+This function gets the number as an argument and sets a current position in a data source.
 
+Example:
+```
+setpos(BRIE_POS + 168) -- Moves current position by 168 bytes ahead.
+setpos(0)              -- Sets current position in the beginning of a data source.
+setpos(BRIE_SIZE - 16) -- Sets current position 16 bytes before the end of a data source.
+```
 
