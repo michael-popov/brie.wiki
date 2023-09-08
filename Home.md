@@ -6,7 +6,7 @@
 
 [Running BRIE.](https://github.com/michael-popov/brie/wiki/Running-BRIE)
 
-Functions.
+[Functions.](https://github.com/michael-popov/brie/wiki/Functions)
 
 Data types.
 
