@@ -67,8 +67,8 @@ h = read('header') -- Read a struct header. Returns a table with fields d1, d2, 
 
 decl('component', 'u32:m f64:v1 f64:v2 str#8:name')
 decl('composite', 'u32:k component#8:arr')
-t = read('composite') -- Returns a table consisting of integer k and an array of tables, each containing a set of values as defined
-                      -- for a struct "component".
+t = read('composite') -- Returns a table consisting of integer k and an array of tables, each containing 
+                      -- a set of values as defined for a struct "component".
 ```
 
 
