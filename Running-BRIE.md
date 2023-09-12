@@ -39,7 +39,7 @@ brie 'scanf("Width: %d", "void#18 u32")' test-16-color.bmp
 ### Running script
 You can store a script in a file and use path to the file as a first command-line argument. You must set one or many data sources in a following command line arguments.
 ```
-$ car > print_widths.brie
+$ cat > print_widths.brie
 printf("File: %s\t\t", BRIE_PATH)
 scanf("Width: %d", "void#18 u32")
 ^D
