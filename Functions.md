@@ -82,3 +82,22 @@ setpos(0)              -- Sets current position in the beginning of a data sourc
 setpos(BRIE_SIZE - 16) -- Sets current position 16 bytes before the end of a data source.
 ```
 
+### find(\<string\>, \<maxOffset\>)
+This function searches for a string in the source starting from the current position up to the maxOffset.
+It returns -1 if a string not found, or a position of the string in the source if it is found.
+
+Example:
+```
+p = find('needle', 1000)
+setpos(p)
+s = read('str#6') -- String s will have value 'needle'
+```
+
+### seterr(\<message\>)
+This function prints error message and completes processing of the current file.
+
+Example:
+```
+seterr('Invalid tag in file '..BRIE_PATH)
+```
+
